@@ -1,10 +1,10 @@
 name: Example Workflow
-
-on: [push]
-
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: bharat.baral@straive.com
-        run: echo "Hello, world!"
+    - name: bharat.baral@straive.com
+      run: echo "Hello, world!"
+'on':
+  push: null
+  workflow_dispatch: null
